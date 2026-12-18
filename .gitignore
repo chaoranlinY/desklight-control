@@ -1,0 +1,8 @@
+cloud_config.py
+*.crt
+*.pem
+*.key
+.env*
+__pycache__/
+node_modules/
+*.local.*
